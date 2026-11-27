@@ -113,6 +113,11 @@ curl -s -X POST "$LINK" -H 'content-type: application/json' -d '{"jsonrpc":"2.0"
 
 Pergunte: **"Onde você quer usar: no Duet, no chat do Claude ou aqui no Claude Code?"**
 
+Se ela perguntar como a Evolution (ou a API paga) liga no Duet, explique: **não liga direto**. O caminho é
+`Duet → conector (o Worker, com as travas) → Evolution → WhatsApp`. O Duet só recebe o link do conector e
+enxerga duas ferramentas; quem fala com a Evolution é o conector, com o endereço, a instância e a chave que
+ficaram na Cloudflare (passo 5). Por isso o Duet nunca vê a chave e não tem como pular as travas.
+
 Para ela colar o link sem ele aparecer no chat, copie para a área de transferência:
 `pbcopy < MEU-LINK.txt` (Mac) ou `type MEU-LINK.txt | clip` (Windows). Diga: "o link já está copiado,
 é só colar (Cmd+V ou Ctrl+V)".
