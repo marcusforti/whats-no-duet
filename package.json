@@ -1,0 +1,8 @@
+{
+  "name": "whats-no-duet",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "teste": "node teste/teste-local.mjs"
+  }
+}

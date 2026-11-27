@@ -1,0 +1,15 @@
+// Configuração do Worker. O Claude preenche o id do KV durante a instalação.
+// Segredos (SEGREDO, EVOLUTION_CHAVE) NUNCA entram aqui: vão por "npx wrangler secret put".
+{
+  "name": "whats-da-casa",
+  "main": "whats-mcp.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "kv_namespaces": [
+    { "binding": "LOG", "id": "TROQUE_PELO_ID_DO_KV" }
+  ],
+  "vars": {
+    "PODE_RECEBER": "TROQUE_PELO_SEU_NUMERO",
+    "LIMITE_DIA": "20"
+  }
+}
